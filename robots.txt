@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# AI pretrazivaci su dozvoljeni (ChatGPT, Perplexity, Claude, Google AI)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://djermanovic.rs/sitemap.xml
